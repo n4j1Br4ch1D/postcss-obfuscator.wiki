@@ -96,8 +96,8 @@ Your demands, suggestions, and contributions are always welcome 😇.
    <tr>
        <td>:computer:<a href="https://github.com/n4j1Br4ch1D" target="_blank" title="NajibRachid: Agile full-stack developer">NajibRachid</a> </td>
        <td>:purple_circle:<a href="https://anmoonweb.com/?ref=postcss-obfuscator" target="_blank" title="ANMOON: Right talents at the right place ">ANMOON</a></td>
-        <td>🥇 <a href="https://x-hub.io/?ref=anmoon-postcss-obfuscator" target="_blank" title="XHUB: For Developers By Developers">Add your Name here</a></td>
-        <td>🥇 <a href="https://x-hub.io/?ref=anmoon-postcss-obfuscator" target="_blank" title="XHUB: For Developers By Developers">Add your Org here</a></td>
+        <td>🥇 <a href="https://www.paypal.com/paypalme/NajibRachid01" target="_blank" title="Add your Name here">Add your Name here</a></td>
+        <td>🥇 <a href="https://www.paypal.com/paypalme/NajibRachid01" target="_blank" title="Add your Org here">Add your Org here</a></td>
    </tr>
 </table>
 
